@@ -1,0 +1,45 @@
+# Real config and secrets — never commit these
+config/config.php
+config/installed.lock
+.env
+.env.local
+.env.*
+!.env.example
+
+# Runtime / logs / pids
+*.log
+*.pid
+cron/*.pid
+cron/watch.pid
+cron/watch.log
+tmp_*
+cache/
+
+# Archives that often contain full config
+*.zip
+*.tar
+*.tar.gz
+*.rar
+website_monitoring_system_cpanel.zip
+
+# Database dumps with real data
+dump.sql
+backup.sql
+*.sql.gz
+
+# Keys
+*.pem
+*.key
+id_rsa
+id_ed25519
+*.ppk
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
+
+# Upload notes that may contain passwords
+上传说明.txt
+UPLOAD.txt
